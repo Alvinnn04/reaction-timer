@@ -1,0 +1,17 @@
+build/
+__pycache__/
+*.pyc
+# keluaran simulator dan Vivado
+xsim.dir/
+.Xil/
+*.jou
+*.pb
+*.wdb
+webtalk*
+vivado*.log
+xvlog.log
+xelab.log
+# folder run mentah; yang disimpan adalah librelane/runs.tgz
+librelane/runs/
+# berkas sementara Word
+~$*

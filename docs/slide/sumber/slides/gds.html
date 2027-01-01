@@ -1,0 +1,19 @@
+<section id="gds" class="s" lang="id">
+<h2>RTL yang sama menjadi layout Sky130</h2>
+<div class="row" style="margin-top:40px;gap:72px">
+<img src="/_blob/98c800704f4784fa4a580e997f3de5c8" alt="Layout GDSII reaction_core yang dirender dengan KLayout" style="width:640px;height:700px;object-fit:contain">
+<div style="width:952px;display:flex;flex-direction:column;gap:32px">
+<div class="disp"><p class="num">0,0146 mm²</p><p class="cap">luas die, 115,59 × 126,31 µm, berisi 821 sel standar</p></div>
+<table style="width:952px;font-size:30px">
+<tr><th style="width:56%">Pemeriksaan signoff</th><th>Hasil</th></tr>
+<tr><td>DRC Magic, KLayout, dan router</td><td><b>0 pelanggaran</b></td></tr>
+<tr><td>LVS</td><td><b>Cocok</b></td></tr>
+<tr><td>Setup dan hold, 9 corner</td><td><b>Terpenuhi di 50 MHz</b></td></tr>
+<tr><td>Slew dan kapasitansi</td><td><b>0 pelanggaran</b></td></tr>
+<tr><td>Fanout</td><td>1, pada akar pohon clock</td></tr>
+</table>
+</div>
+</div>
+<p class="foot">Andi Valent Frandira</p>
+<aside>Bagian Andi lagi. Tunjukkan GDS di KLayout kalau sempat. Satu pelanggaran fanout yang tersisa ada di buffer akar pohon clock, clkbuf_0_clk, yang menggerakkan 16 buffer cabang dengan batas 10. Slew dan kapasitansinya masih dalam batas, jadi tidak memengaruhi fungsi.</aside>
+</section>

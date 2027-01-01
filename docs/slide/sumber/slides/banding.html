@@ -1,0 +1,16 @@
+<section id="banding" class="s" lang="id">
+<h2>Kecepatannya berdekatan, dayanya jauh berbeda</h2>
+<table style="margin-top:44px">
+<tr><th style="width:32%">Metrik core</th><th style="width:34%">FPGA Artix-7, 28 nm</th><th>ASIC Sky130, 130 nm</th></tr>
+<tr><td>Logika</td><td>113 LUT</td><td>367 gerbang, ditambah buffer</td></tr>
+<tr><td>Flip-flop</td><td>106, FSM biner 3 bit</td><td>98, FSM one-hot 5 bit</td></tr>
+<tr><td>f maks, corner lambat</td><td><b>164 MHz</b></td><td><b>138 MHz</b></td></tr>
+<tr><td>Jalur kritis</td><td>77% waktu di kawat</td><td>Buffer slew 2,26 ns</td></tr>
+<tr><td>Daya</td><td><b>184 mW</b>, seluruh chip</td><td><b>0,474 mW</b>, core saja</td></tr>
+<tr><td>Mengubah rancangan</td><td>Sintesis ulang, hitungan menit</td><td>Fabrikasi ulang</td></tr>
+</table>
+<div style="flex:1"></div>
+<p style="width:1664px;font-size:30px">Pilih <b>FPGA</b> untuk prototipe dan jumlah sedikit. Pilih <b>ASIC</b> untuk produksi massal atau alat bertenaga baterai.</p>
+<p class="foot">Andi Valent Frandira</p>
+<aside>Jangan bandingkan angka daya sebagai rasio langsung. Dari 184 miliwatt di FPGA, 106 dipakai MMCM, 72 daya statis chip, dan 5 untuk I/O; logikanya sendiri di bawah 1 miliwatt. Kecepatan berdekatan walau FPGA memakai proses lebih baru, karena sebagian besar waktunya habis di kawat antarblok. Jalur kritis kedua alat menyentuh bagian yang sama, pembagi clock dan penghitung BCD, tetapi arahnya berlawanan.</aside>
+</section>

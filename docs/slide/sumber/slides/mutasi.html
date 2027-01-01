@@ -1,0 +1,17 @@
+<section id="mutasi" class="s" lang="id">
+<h2>Testbench ikut diuji dengan enam kesalahan sengaja</h2>
+<div class="row" style="margin-top:56px;gap:64px">
+<table style="width:960px;font-size:34px">
+<tr><th style="width:66%">Kesalahan yang disisipkan</th><th>Hasil</th></tr>
+<tr><td>Curang hanya dikenali saat tick</td><td>Tertangkap</td></tr>
+<tr><td>Batas 999 ms dihapus</td><td>Tertangkap</td></tr>
+<tr><td>Pembagi clock kurang satu siklus</td><td>Tertangkap</td></tr>
+<tr><td>Fase tick tidak diulang saat GO</td><td>Tertangkap</td></tr>
+<tr><td>Posisi tap LFSR salah</td><td>Tertangkap</td></tr>
+<tr><td>Debounce dimatikan</td><td><b><span style="color:#B8431A">Awalnya lolos</span></b></td></tr>
+</table>
+<div class="card" style="width:640px"><h3>Celah yang ditemukan</h3><p style="font-size:34px">Di skenario lama, semua pantulan terjadi saat FSM mengabaikan tombol itu.</p><p style="font-size:34px">Skenario 19 dan 20 melepas tombol pada state yang memperhatikannya. Sekarang keenam kesalahan tertangkap.</p></div>
+</div>
+<p class="foot">Andi Valent Frandira</p>
+<aside>Testbench yang selalu PASS tidak berguna. Karena itu RTL dirusak satu per satu, lalu dilihat apakah testbench menyadarinya. Kesalahan debounce awalnya lolos. Contoh bahayanya: REACT yang dilepas saat WAIT bisa memantul dan terbaca sebagai curang.</aside>
+</section>

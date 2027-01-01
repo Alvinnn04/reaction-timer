@@ -1,0 +1,99 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/alvin/Downloads/reaction-timer/src/tick_gen.sv" into library work
+INFO: [VRFC 10-311] analyzing module tick_gen
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/alvin/Downloads/reaction-timer/src/btn_cond.sv" into library work
+INFO: [VRFC 10-311] analyzing module btn_cond
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/alvin/Downloads/reaction-timer/src/lfsr16.sv" into library work
+INFO: [VRFC 10-311] analyzing module lfsr16
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/alvin/Downloads/reaction-timer/src/bcd_counter3.sv" into library work
+INFO: [VRFC 10-311] analyzing module bcd_counter3
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/alvin/Downloads/reaction-timer/src/seg7.sv" into library work
+INFO: [VRFC 10-311] analyzing module seg7
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/alvin/Downloads/reaction-timer/src/reaction_core.sv" into library work
+INFO: [VRFC 10-311] analyzing module reaction_core
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/alvin/Downloads/reaction-timer/tb/tb_reaction_core.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_reaction_core
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/AMDDesignTools/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe --nolog tb_reaction_core -timescale 1ns/1ps -s lap -O2 
+Multi-threading is on. Using 10 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.tick_gen(CLKS_PER_MS=10)
+Compiling module work.btn_cond_default
+Compiling module work.lfsr16
+Compiling module work.bcd_counter3
+Compiling module work.seg7
+Compiling module work.reaction_core(CLKS_PER_MS=10)
+Compiling module work.tb_reaction_core
+Built simulation snapshot lap
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Sat Jan  2 03:48:03 2027
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/lap/xsim_script.tcl
+# xsim {lap} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS  reset_ke_idle  tampilan=---
+PASS  react_diabaikan_di_idle  tampilan=---
+PASS  normal_215ms  tampilan=215
+PASS  react_diabaikan_di_result  tampilan=215
+PASS  curang_saat_menunggu  tampilan=Err
+PASS  react_diabaikan_di_foul  tampilan=Err
+PASS  curang_siklus_terakhir  tampilan=Err
+PASS  batas_0ms  tampilan=000
+PASS  batas_0ms_akhir  tampilan=000
+PASS  batas_1ms_awal  tampilan=001
+PASS  batas_99ms_akhir  tampilan=099
+PASS  batas_100ms_awal  tampilan=100
+PASS  batas_998ms_akhir  tampilan=998
+PASS  tepat_999ms  tampilan=999
+PASS  batas_waktu_999ms  tampilan=999
+PASS  tombol_memantul  tampilan=321
+PASS  start_diabaikan_saat_main  tampilan=456
+PASS  react_ditahan_sejak_awal  tampilan=780
+PASS  react_lepas_memantul_wait  tampilan=234
+PASS  start_lepas_memantul_hasil  tampilan=345
+PASS  reset_saat_go  tampilan=---
+PASS  acak_00  tampilan=516
+PASS  acak_01  tampilan=876
+PASS  acak_02  tampilan=315
+PASS  acak_03  tampilan=253
+PASS  acak_04  tampilan=361
+PASS  acak_05  tampilan=838
+PASS  acak_06  tampilan=355
+PASS  acak_07  tampilan=694
+PASS  acak_08  tampilan=817
+PASS  acak_09  tampilan=092
+PASS  acak_10  tampilan=553
+PASS  acak_11  tampilan=445
+PASS  acak_12  tampilan=023
+PASS  acak_13  tampilan=226
+PASS  acak_14  tampilan=716
+PASS  acak_15  tampilan=658
+PASS  acak_16  tampilan=600
+PASS  acak_17  tampilan=938
+PASS  acak_18  tampilan=814
+PASS  acak_19  tampilan=188
+Cakupan transisi FSM:
+            IDLE   -> WAIT 2 kali           
+            WAIT   -> FOUL 2 kali           
+              WAIT   -> GO 35 kali           
+          GO     -> RESULT 34 kali           
+            RESULT -> WAIT 33 kali           
+            FOUL   -> WAIT 2 kali           
+Skenario: 41 PASS, 0 FAIL | siklus dibandingkan: 1278719 | beda: 0 | transisi belum tercakup: 0
+HASIL AKHIR: PASS
+$finish called at time : 25574380 ns : File "C:/Users/alvin/Downloads/reaction-timer/tb/tb_reaction_core.sv" Line 100
+exit
+INFO: [Common 17-206] Exiting xsim at Sat Jan  2 03:48:08 2027...

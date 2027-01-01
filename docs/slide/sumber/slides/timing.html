@@ -1,0 +1,17 @@
+<section id="timing" class="s" lang="id">
+<h2>Jalur terpanjang: pembagi clock ke digit puluhan</h2>
+<p class="lab" style="margin-top:16px;font-size:28px">Waktu tempuh dari u_tick.cnt[7] ke tens[2] di corner lambat, total 7,67 ns dari 20 ns</p>
+<div class="bars" style="margin-top:36px">
+<div class="bar"><p class="k">Clock sampai ke flip-flop asal</p><div class="t"><div class="f " style="width:102px"></div></div><p class="v">0,87 ns</p></div>
+<div class="bar"><p class="k">Keluaran flip-flop penghitung</p><div class="t"><div class="f " style="margin-left:102px;width:102px"></div></div><p class="v">0,87 ns</p></div>
+<div class="bar"><p class="k">Pembanding 49.999, bagian 1</p><div class="t"><div class="f " style="margin-left:204px;width:70px"></div></div><p class="v">0,60 ns</p></div>
+<div class="bar"><p class="k">Buffer perbaikan slew</p><div class="t"><div class="f bad" style="margin-left:274px;width:264px"></div></div><p class="v">2,26 ns</p></div>
+<div class="bar"><p class="k">Pembanding, bagian 2</p><div class="t"><div class="f " style="margin-left:538px;width:95px"></div></div><p class="v">0,81 ns</p></div>
+<div class="bar"><p class="k">Pengaktif dan pembawa BCD</p><div class="t"><div class="f " style="margin-left:633px;width:230px"></div></div><p class="v">1,97 ns</p></div>
+<div class="bar"><p class="k">Penentu digit puluhan</p><div class="t"><div class="f " style="margin-left:863px;width:33px"></div></div><p class="v">0,28 ns</p></div>
+</div>
+<div style="flex:1"></div>
+<p style="font-size:30px">Buffer itu menghapus 55 pelanggaran slew dari run pertama. Harganya, frekuensi maksimum turun dari 167 menjadi <b>138 MHz</b>, masih jauh di atas target 50 MHz.</p>
+<p class="foot">Andi Valent Frandira</p>
+<aside>Dalam bahasa RTL: pencacah dibandingkan dengan 49.999, hasilnya menjadi tick, lalu tick menentukan apakah digit puluhan bertambah. Semuanya dalam satu siklus. Slack antar-register tersisa 12,77 nanodetik. Kalau perlu lebih cepat, tick cukup disimpan dulu di satu flip-flop supaya jalurnya terpotong dua.</aside>
+</section>

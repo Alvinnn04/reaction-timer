@@ -1,0 +1,15 @@
+<section id="spesifikasi" class="s" lang="id">
+<h2>Target rancangan</h2>
+<table style="margin-top:56px;font-size:34px">
+<tr><th style="width:30%">Butir</th><th style="width:34%">Nilai</th><th>Alasan</th></tr>
+<tr><td>Clock</td><td><b>50 MHz</b></td><td>Sama untuk FPGA dan ASIC</td></tr>
+<tr><td>Resolusi dan rentang</td><td><b>1 ms</b>, 000 sampai 999 ms</td><td>Cukup untuk reaksi manusia</td></tr>
+<tr><td>Jeda acak</td><td><b>2000 sampai 4047 ms</b></td><td>2000 ditambah 11 bit dari LFSR</td></tr>
+<tr><td>Pin I/O core</td><td><b>27 bit</b></td><td>4 masukan dan 23 keluaran</td></tr>
+<tr><td>FPGA</td><td>Artix-7, target Basys-3</td><td>Wrapper dipisah dari core</td></tr>
+<tr><td>ASIC</td><td>Sky130A, sky130_fd_sc_hd</td><td>PDK terbuka</td></tr>
+<tr><td>Prioritas PPA</td><td><b>Area, daya, lalu kecepatan</b></td><td>50 MHz sudah jauh di atas kebutuhan</td></tr>
+</table>
+<p class="foot">Muhammad Haiqal</p>
+<aside>Kecepatan ditaruh terakhir karena yang diukur adalah milidetik, sedangkan satu siklus clock hanya 20 nanodetik. Fungsi seperti ini paling masuk akal sebagai blok kecil di dalam chip lain, jadi area dan daya lebih penting.</aside>
+</section>

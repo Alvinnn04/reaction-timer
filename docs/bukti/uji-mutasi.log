@@ -1,0 +1,7 @@
+tanpa_mutasi: LOLOS
+batas_999_dihapus: TERTANGKAP, 3 skenario gagal, pertama: batas_waktu_999ms
+curang_hanya_saat_tick: TERTANGKAP, 3 skenario gagal, pertama: curang_siklus_terakhir
+pembagi_kurang_satu: TERTANGKAP, 38 skenario gagal, pertama: normal_215ms
+fase_tidak_disejajarkan: TERTANGKAP, 7 skenario gagal, pertama: batas_0ms_akhir
+tap_lfsr_salah: TERTANGKAP, 37 skenario gagal, pertama: normal_215ms
+debounce_dimatikan: TERTANGKAP, 3 skenario gagal, pertama: react_lepas_memantul_wait

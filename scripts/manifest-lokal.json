@@ -1,0 +1,45 @@
+{
+ "version": 1,
+ "assets": [
+  {
+   "content": "common",
+   "filename": "common.tar.zst",
+   "url": "http://127.0.0.1:8765/f/common.tar.zst"
+  },
+  {
+   "content": "sky130_fd_io",
+   "filename": "sky130_fd_io.tar.zst",
+   "url": "http://127.0.0.1:8765/f/sky130_fd_io.tar.zst"
+  },
+  {
+   "content": "sky130_fd_pr",
+   "filename": "sky130_fd_pr.tar.zst",
+   "url": "http://127.0.0.1:8765/f/sky130_fd_pr.tar.zst"
+  },
+  {
+   "content": "sky130_fd_pr_reram",
+   "filename": "sky130_fd_pr_reram.tar.zst",
+   "url": "http://127.0.0.1:8765/f/sky130_fd_pr_reram.tar.zst"
+  },
+  {
+   "content": "sky130_fd_sc_hd",
+   "filename": "sky130_fd_sc_hd.tar.zst",
+   "url": "http://127.0.0.1:8765/f/sky130_fd_sc_hd.tar.zst"
+  },
+  {
+   "content": "sky130_fd_sc_hvl",
+   "filename": "sky130_fd_sc_hvl.tar.zst",
+   "url": "http://127.0.0.1:8765/f/sky130_fd_sc_hvl.tar.zst"
+  },
+  {
+   "content": "sky130_ml_xx_hd",
+   "filename": "sky130_ml_xx_hd.tar.zst",
+   "url": "http://127.0.0.1:8765/f/sky130_ml_xx_hd.tar.zst"
+  },
+  {
+   "content": "sky130_sram_macros",
+   "filename": "sky130_sram_macros.tar.zst",
+   "url": "http://127.0.0.1:8765/f/sky130_sram_macros.tar.zst"
+  }
+ ]
+}

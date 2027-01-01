@@ -1,0 +1,19 @@
+<section id="verifikasi" class="s" lang="id">
+<h2>Setiap siklus dibandingkan dengan golden model</h2>
+<div class="row" style="margin-top:64px;gap:24px;align-items:center">
+<div class="card" style="width:440px;height:250px"><h3>Golden model</h3><p>Python, menghitung dari selisih waktu</p></div>
+<x-connector style="width:40px"></x-connector>
+<div class="card" style="width:632px;height:250px"><h3>Testbench</h3><p>Membandingkan 23 bit keluaran di setiap siklus, lalu mencetak PASS atau FAIL</p></div>
+<x-connector head="both" style="width:40px"></x-connector>
+<div class="card" style="width:416px;height:250px"><h3>Core RTL</h3><p>SystemVerilog, menghitung tiap tick</p></div>
+</div>
+<div class="row" style="margin-top:56px;gap:88px">
+<div class="disp" style="width:440px"><p class="num">41/41</p><p class="cap">skenario PASS</p></div>
+<div class="disp" style="width:632px"><p class="num">1.278.719</p><p class="cap">siklus dibandingkan, tanpa selisih</p></div>
+<div class="disp" style="width:416px"><p class="num">6/6</p><p class="cap">transisi FSM tercakup</p></div>
+</div>
+<div style="flex:1"></div>
+<p>Hasilnya sama di Icarus Verilog, Verilator, dan XSim. Lint <b>verilator -Wall</b> tanpa peringatan.</p>
+<p class="foot">Andi Valent Frandira</p>
+<aside>Mulai bagian Andi. RTL menghitung dengan pencacah, sedangkan golden model menghitung selisih waktu. Karena caranya berbeda, kesalahan hitung di satu sisi kecil kemungkinannya terulang di sisi lain. 41 skenario terdiri dari kasus normal, curang, kondisi batas, pantulan tombol, reset, dan 20 putaran acak.</aside>
+</section>

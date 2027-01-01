@@ -1,0 +1,9 @@
+PASS  MMCM menghasilkan periode 20.00 ns
+PASS  tampil ---, LED padam
+PASS  REACT saat menunggu: LED 15-12 menyala
+PASS  tampil Err
+PASS  jeda habis: LED 7-0 menyala
+PASS  REACT 12,5 ms setelah GO tampil 012
+PASS  reset ditekan
+PASS  setelah reset tampil ---
+HASIL AKHIR: PASS

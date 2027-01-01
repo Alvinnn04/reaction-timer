@@ -1,0 +1,17 @@
+<section id="area" class="s" lang="id">
+<h2>Flip-flop memakan 45% luas hasil sintesis</h2>
+<p class="lab" style="margin-top:16px;font-size:28px">Luas sel per jenis dalam µm², total 523 sel dan 5.465 µm² (log Yosys)</p>
+<div class="bars" style="margin-top:36px">
+<div class="bar"><p class="k">Flip-flop, 98 sel</p><div class="t"><div class="f hot" style="width:900px"></div></div><p class="v">2.464 (45%)</p></div>
+<div class="bar"><p class="k">NAND dan NOR, 155 sel</p><div class="t"><div class="f " style="width:352px"></div></div><p class="v">965 (18%)</p></div>
+<div class="bar"><p class="k">AOI, OAI, dan sejenisnya, 124 sel</p><div class="t"><div class="f " style="width:318px"></div></div><p class="v">870 (16%)</p></div>
+<div class="bar"><p class="k">XOR dan XNOR, 38 sel</p><div class="t"><div class="f " style="width:122px"></div></div><p class="v">333 (6%)</p></div>
+<div class="bar"><p class="k">Buffer dan inverter, 58 sel</p><div class="t"><div class="f " style="width:108px"></div></div><p class="v">295 (5%)</p></div>
+<div class="bar"><p class="k">Multiplekser, 16 sel</p><div class="t"><div class="f " style="width:101px"></div></div><p class="v">277 (5%)</p></div>
+<div class="bar"><p class="k">AND dan OR, 34 sel</p><div class="t"><div class="f " style="width:96px"></div></div><p class="v">263 (5%)</p></div>
+</div>
+<div style="flex:1"></div>
+<p style="font-size:30px">Satu flip-flop sekitar tujuh kali luas gerbang NAND2. Mengurangi register lebih berpengaruh daripada menyederhanakan gerbang. Bagian RTL penghasil sel terbanyak adalah modul puncak, dengan penghitung jeda dan register keluaran.</p>
+<p class="foot">Andi Valent Frandira</p>
+<aside>RTL punya 96 bit register, tetapi hasilnya 98 flip-flop, karena Yosys mengubah FSM dari 3 bit biner menjadi 5 bit one-hot. Setelah layout jumlah sel naik dari 523 menjadi 821 karena tambahan buffer, pohon clock, dan sel tap. Di layout akhir porsi flip-flop turun menjadi sekitar 35 persen.</aside>
+</section>

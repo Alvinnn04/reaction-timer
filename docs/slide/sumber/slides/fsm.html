@@ -1,0 +1,23 @@
+<section id="fsm" class="s" lang="id">
+<h2>Lima state mengatur satu putaran</h2>
+<div class="blk" style="left:128px;top:290px;width:320px;height:140px"><p class="n">S_IDLE</p><p class="d">tampil ---</p></div>
+<div class="blk" style="left:740px;top:290px;width:320px;height:140px"><p class="n">S_WAIT</p><p class="d">layar padam, jeda acak</p></div>
+<div class="blk dark" style="left:1472px;top:290px;width:320px;height:140px"><p class="n">S_GO</p><p class="d">LED menyala</p></div>
+<div class="blk" style="left:740px;top:700px;width:320px;height:140px;background:#F3D9CC"><p class="n">S_FOUL</p><p class="d" style="color:#5A2A17">curang, tampil Err</p></div>
+<div class="blk" style="left:1472px;top:700px;width:320px;height:140px"><p class="n">S_RESULT</p><p class="d">tampil waktu</p></div>
+<x-connector x1="448" y1="360" x2="740" y2="360" head="end"></x-connector>
+<p class="sig" style="left:556px;top:316px">START</p>
+<x-connector x1="1060" y1="340" x2="1472" y2="340" head="end"></x-connector>
+<p class="sig" style="left:1194px;top:296px">jeda habis</p>
+<x-connector x1="1632" y1="430" x2="1632" y2="700" head="end"></x-connector>
+<p class="sig" style="left:1390px;top:530px">REACT atau<br>sudah 999 ms</p>
+<x-connector x1="820" y1="430" x2="820" y2="700" head="end"></x-connector>
+<p class="sig" style="left:732px;top:548px">REACT</p>
+<x-connector x1="940" y1="700" x2="940" y2="430" head="end"></x-connector>
+<p class="sig" style="left:956px;top:600px">START</p>
+<x-connector x1="1472" y1="740" x2="1060" y2="410" head="end"></x-connector>
+<p class="sig" style="left:1164px;top:578px">START</p>
+<div class="card" style="position:absolute;left:128px;top:560px;width:520px"><h3>Kalau bersamaan</h3><p style="font-size:30px">REACT diperiksa lebih dulu daripada habisnya jeda. Jatuh di siklus yang sama berarti curang, karena LED belum menyala.</p></div>
+<p class="foot">Muhammad Haiqal</p>
+<aside>Ikuti jalur atas dulu: IDLE, WAIT, GO, RESULT. Lalu jalur curang ke FOUL. Kemungkinan pertanyaan: apa yang terjadi kalau REACT dan habisnya jeda jatuh di siklus yang sama. Jawabannya curang, dan kasus ini diuji khusus di skenario 7.</aside>
+</section>

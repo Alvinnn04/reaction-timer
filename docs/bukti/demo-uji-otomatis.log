@@ -1,0 +1,14 @@
+PASS  layar awal '---'  '---'
+PASS  jeda acak 2,0-4,1 detik  3.07 s
+PASS  waktu reaksi  layar 151 ms, jam laptop 150.5 ms
+PASS  jeda acak 2,0-4,1 detik  3.11 s
+PASS  waktu reaksi  layar 251 ms, jam laptop 250.3 ms
+PASS  jeda acak 2,0-4,1 detik  2.08 s
+PASS  waktu reaksi  layar 400 ms, jam laptop 400.7 ms
+PASS  jeda acak 2,0-4,1 detik  2.33 s
+PASS  waktu reaksi  layar 701 ms, jam laptop 700.8 ms
+PASS  curi start -> Err dan FOUL  'Err'
+PASS  tidak menekan -> berhenti di 999  '999'
+PASS  RESET -> kembali '---'  '---'
+['Selesai: 17898 ms, keterlambatan terbesar 1.8 ms, terlambat >5 ms sebanyak 0 kali']
+HASIL: SEMUA PASS

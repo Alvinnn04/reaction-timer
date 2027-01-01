@@ -1,0 +1,14 @@
+<section id="fpga" class="s" lang="id">
+<h2>Di Artix-7, core hanya memakai 113 LUT</h2>
+<div class="row" style="margin-top:56px;gap:32px">
+<div class="disp fill"><p class="num">113</p><p class="cap">LUT untuk core, 0,59% chip untuk seluruh rancangan</p></div>
+<div class="disp fill"><p class="num">106</p><p class="cap">flip-flop: 96 dari RTL dan 10 salinan register LED</p></div>
+<div class="disp fill"><p class="num">164 MHz</p><p class="cap">frekuensi maksimum, targetnya 50 MHz</p></div>
+</div>
+<div class="row" style="margin-top:40px;gap:32px">
+<div class="card fill"><h3>Hal khusus vendor ada di wrapper</h3><p>MMCM 100 ke 50 MHz, sinkronisasi reset, pemindai 7-segment, dan pin board. Core dipakai tanpa diubah.</p></div>
+<div class="card fill"><h3>Status pengujian</h3><p>Bitstream jadi, timing terpenuhi, DRC Vivado bersih, dan wrapper lolos simulasi. Belum dijalankan di board fisik.</p></div>
+</div>
+<p class="foot">Muhammad Haiqal</p>
+<aside>Kembali ke Haiqal. Jelaskan kenapa flip-flop 106, bukan 96: Vivado menggandakan register LED karena satu sinyal menggerakkan banyak pin. Frekuensi maksimum dihitung dari slack: 1 dibagi 20 dikurangi 13,913 nanodetik. Simulasi wrapper memakai jeda yang dipendekkan; jeda penuh diuji terpisah di core.</aside>
+</section>

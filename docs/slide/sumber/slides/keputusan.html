@@ -1,0 +1,15 @@
+<section id="keputusan" class="s" lang="id">
+<h2>Tiga keputusan yang membuat hitungannya teliti</h2>
+<div class="row" style="margin-top:40px;gap:40px">
+<div class="card fill"><h3>LFSR berputar terus</h3><p>Register geser 16 bit berganti nilai tiap 20 ns. Saat START ditekan, nilainya ditentukan oleh waktu tekan manusia.</p></div>
+<div class="card fill"><h3>Tepi pertama langsung diterima</h3><p>Tombol dikunci sekitar 10 ms setelah tepi pertama, bukan ditunggu stabil dulu. Pantulan diabaikan tanpa menambah waktu reaksi.</p></div>
+<div class="card fill"><h3>Fase tick diulang saat GO</h3><p>Pembagi clock dikosongkan tepat ketika LED menyala, sehingga milidetik pertama selalu utuh.</p></div>
+</div>
+<div class="row" style="margin-top:32px;gap:40px">
+<div class="disp fill" style="justify-content:flex-start;padding:28px 40px"><p class="num">65.535</p><p class="cap">langkah sebelum deret LFSR berulang</p></div>
+<div class="disp fill" style="justify-content:flex-start;padding:28px 40px"><p class="num">≤ 60 ns</p><p class="cap">dari tombol sampai FSM berpindah</p></div>
+<div class="disp fill" style="justify-content:flex-start;padding:28px 40px"><p class="num">50.000</p><p class="cap">siklus clock untuk setiap 1 ms</p></div>
+</div>
+<p class="foot">Muhammad Haiqal</p>
+<aside>Tiap kotak gelap adalah angka untuk keputusan di atasnya. 60 ns berasal dari tiga tepi clock: dua untuk sinkronisasi, satu untuk perpindahan state. Angka itu berlaku kalau tombol sedang tidak dikunci. Dibanding 1 ms, pengaruhnya hanya 0,006 persen.</aside>
+</section>
